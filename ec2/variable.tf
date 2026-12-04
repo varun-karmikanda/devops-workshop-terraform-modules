@@ -35,3 +35,9 @@ variable "root_volume_size" {
   type        = number
   default     = 50
 }
+
+variable "instance_name" {
+  description = "Name tag for the jenkins EC2 instance"
+  type = string
+  default = "workshop-jenkins"
+}
